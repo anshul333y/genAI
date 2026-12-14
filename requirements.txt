@@ -1,0 +1,22 @@
+dotenv
+
+tiktoken
+
+langchain
+langchain-google-genai
+langchain-ollama
+langchain-groq
+
+pydantic
+
+# langchain-anthropic
+# langchain-openai
+# langchain-community
+
+# langgraph
+# streamlit
+# pypdf
+# beautifulsoup4
+# wikipedia
+# langchain-text-splitters
+# langchain-chroma
